@@ -10,7 +10,7 @@ This project consists of a implementing HashiCorp Vault to securely manage secre
 - <b>HashiCop Vault</b>
 
 <h2>Project Setup</h2>
-The first thing I did was launcha  Linux based VM with HashiCorp Vault installed and configured the vault server address and verified it's operational state.
+The first thing I did was launch a  Linux based VM with HashiCorp Vault installed and configured the vault server address and verified it's operational state.
 <br />
 <img width="1892" height="426" alt="Screen Shot 2025-08-22 at 15 10 57 PM" src="https://github.com/user-attachments/assets/3b35c8dd-7042-4550-9345-227641b9dd91" />
 <br />
